@@ -1,0 +1,551 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary: #00E5FF;
+    --primary-alt: #00BEEA;
+    --secondary: #000000;
+    --light: #f8f9fa;
+    --dark: #212529;
+    --gray: #6c757d;
+    --card-bg: rgba(255, 255, 255, 0.95);
+}
+
+body {
+    background-color: #0a0a0a;
+    color: white;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {
+    background-color: var(--secondary);
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 1.5rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 0;
+    position: relative;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: var(--primary);
+}
+
+nav ul li a {
+    color: white;
+}
+
+nav ul li a ::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary);
+}
+
+nav a:hover{
+    color: #00BEEA;
+    border-bottom: 3px solid #00BEEA;
+}
+
+.dropdown {
+    float: left;
+    overflow:hidden;
+    font-size: 16px;
+  }
+
+.dropbtn{
+   background-color: var(--primary);
+   text-decoration: none;
+   font-weight: 500;
+   font-size: 16px;
+   color: white;
+   position:relative;
+   padding:0.5rem 0;
+   
+    
+} 
+
+.dropbtn::after{
+   content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    transition: 0.3s #00BEEA ;
+    height: 2px;
+    background-color: var(--primary); 
+}
+
+.dropbtn:hover::after{
+    width: 100%;
+}
+
+.dropbtn:hover{
+    color: #00BEEA;
+    border-bottom: 3px solid #00BEEA;
+}
+
+/*.dropdown.dropbtn:hover {
+    color: var(--primary);
+}*/
+
+  
+  /* Style the dropdown button to fit inside the topnav */
+  .dropdown .dropbtn {
+    font-size: 2 rem;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 4px 6px;
+    background-color: inherit;
+   
+    display: block;
+    margin: 0;
+  }
+  
+  /* Style the dropdown content (hidden by default) */
+  .dropdown-content {
+    display: none;
+    color: white;
+    position: absolute;
+    background-color: var(--secondary);
+    /*min-width: 200px;
+    box-shadow: 0px 8px 16px 0px #00BEEA;
+    z-index: 1;*/
+    
+    
+  }
+  
+  /* Style the links inside the dropdown */
+  .dropdown-content a {
+    float: none;
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    line-height: 2.5;
+    font-weight: 400;
+  }
+  
+  /* Add a dark background on topnav links and the dropdown button on hover */
+  .dropdown:hover .dropbtn {
+    
+    color: white;
+    border: transparent;
+  }
+  
+  /* Add a grey background to dropdown links on hover */
+  .dropdown-content a:hover {
+    font-weight: 500;
+    color: #00BEEA;
+    border: transparent;
+  }
+  
+  /* Show the dropdown menu when the user moves the mouse over the dropdown button */
+  .dropdown:hover .dropdown-content {
+    display: block;
+    
+
+  }
+  
+
+
+.sign-in-btn {
+    background-color: transparent;
+    color: white;
+    border: 1px solid var(--primary);
+    padding: 0.5rem 1.5rem;
+    margin-top: -10px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px rgba(0, 190, 234, 0.3);
+}
+
+.sign-in-btn:hover {
+    background-color: var(--primary);
+    color: #0a0a0a;
+    box-shadow: 0 0 15px rgba(0, 190, 234, 0.5);
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--primary);
+}
+
+.abc {
+    height: 100vh;
+    background: url('../Images/bg.png') center/cover no-repeat;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    color: #fff;
+    position: relative;
+}
+
+.abc::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.abc-content {
+    position: relative;
+    z-index: 1;
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.abc h1 {
+    font-size: 50px;
+    color: #00e1ff;
+    /* text-shadow: 0 0 20px #00e1ff; */
+}
+
+.abc p {
+    margin: 20px 0;
+    font-size: 25px;
+}
+
+.btn1 {
+    padding: 12px 30px;
+    border: 2px solid #00e1ff;
+    background: transparent;
+    color: #00e1ff;
+    border-radius: 30px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.4s;
+    margin: 10px;
+}
+
+.btn1:hover {
+    background: #00e1ff;
+    color: #000;
+    box-shadow: 0 0 20px #00e1ff;
+    transform: scale(1.01);
+}
+
+.why-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 60px;
+}
+
+.about {
+    height: 100vh;
+    background: url('../Images/bg2.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    color: #fff;
+    position: relative;
+}
+
+.why-left {
+    max-width: 60%;
+}
+
+.why-title {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.why-big {
+    font-size: 200px;         /* Bigger font */
+    font-weight: 800;
+    color: #00e1ff;          /* Choose your colour */
+}
+
+.why-small {
+    font-size: 100px;         /* Smaller than Why */
+    font-weight: 700;
+    color: white;          /* Different colour */
+    margin-left: 5px;
+}
+
+
+
+.why-right {
+    max-width: 50%;
+    padding-right: 40px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.why-feature {
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    background: rgba(0, 20, 26, 1);
+    border-left: 4px solid #00eaff;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.why-feature:hover {
+    transform: translateX(8px);
+    background: rgba(0, 20, 26, 0.75);
+}
+
+.why-feature h3 {
+    font-size: 20px;
+    margin: 0;
+    color: #00eaff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.why-feature p {
+    margin-top: 8px;
+    line-height: 1.5;
+    color: #d8d8d8;
+}
+
+/* Make Font Awesome icons look good */
+.why-feature i {
+    font-size: 22px;
+}
+
+@media(max-width: 1024px) {
+    .about {
+        justify-content: initial;
+        padding-top: 5%;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .why-section{
+        display: block;
+        padding: 0;
+    }
+
+    .why-left{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .why-left, .why-right {
+        max-width: 100%;
+    }
+
+    .why-left {
+        margin-bottom: 5%;
+    }
+
+    .why-right{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0px;
+    }
+
+    .why-feature {
+        width: 95%;
+        padding: 30px 20px;
+    }
+    
+}
+
+/* Footer */
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 4rem 0 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-column h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+    color: var(--primary);
+}
+
+.footer-column h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary);
+    box-shadow: 0 0 5px var(--primary);
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-column ul li a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: var(--primary);
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--primary);
+    color: #0a0a0a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 229, 255, 0.3);
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #bbb;
+    font-size: 0.9rem;
+}
+
+/*Responsive*/
+@media(max-width:995px){
+    nav{
+        display: none;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 80%;
+        border-left: 3px solid#00BEEA;
+        border-bottom: 3px solid #00BEEA;
+        border-bottom-left-radius: 2rem;
+        padding: 1rem solid;
+        background-color: #00BEEA;
+        border-top: 0.1rem solid #00BEEA;
+        
+    }
+
+    nav a{
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+        
+    }
+
+    nav a:hover{
+        padding: 1rem;
+        border-radius: 0.5rem;
+        border-bottom: 0.5rem solid #00BEEA;
+    }
+}
+
+@media (max-width: 767px) {
+    .about {
+        padding-top: 0px;
+    }
+
+    .why-feature {
+        padding: 20px 20px;
+        margin-bottom: 15px;
+    }
+}

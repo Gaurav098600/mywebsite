@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Club - Programs</title>
+    <link rel="stylesheet" href="Styles/program1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="Scripts/program.js"></script>
+</head>
+<body>
+<!-- Header -->
+<header>
+    <div class="container header-container">
+        <a href="index.html" class="logo">FITNESS <span>CLUB</span></a>
+            <!--<div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>-->
+        <nav>
+            <ul>
+                <li class="dropdown">
+                <button class="dropbtn">Workouts</button>
+                <div class="dropdown-content">
+                    <a href="women.html">Women</a>
+                    <a href="men.html">Men</a>s
+                </div>
+                </li>
+                    <li><a href="programs.html" class="active">Programs</a></li>
+                    <li><a href="diet.html">Diet</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><button class="sign-in-btn" onclick="location.href='idk.html'">Sign In</button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Programs Hero Section -->
+    <section class="programs-hero">
+        <div class="container">
+            <h1>Find Your Perfect Fitness Program</h1>
+            <p>Science-backed, results-driven workouts tailored to your unique goals and fitness level. Start your transformation today.</p>
+            <a href="#" class="cta-button" id="book-session-btn">Book a Free Session</a>
+        </div>
+    </section>
+
+    <!-- Programs Filter -->
+    <section class="programs-filter">
+        <div class="container filter-container">
+            <button class="filter-btn active" data-filter="all">All Programs</button>
+            <button class="filter-btn" data-filter="weight-loss">Weight Loss</button>
+            <button class="filter-btn" data-filter="muscle-building">Muscle Building</button>
+            <button class="filter-btn" data-filter="toning">Toning</button>
+            <button class="filter-btn" data-filter="functional">Functional Fitness</button>
+            <button class="filter-btn" data-filter="beginner">Beginner</button>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs-section">
+        <div class="Pcontainer">
+            <div class="section-title">
+                <h2>Our Fitness Programs</h2>
+                <p>Choose from our expertly designed programs to achieve your fitness goals faster and more effectively.</p>
+            </div>
+            
+            <div class="programs-grid">
+                <!-- Program 1 -->
+                <div class="program-card" data-category="weight-loss beginner">
+                    <div class="program-image">
+                        <img src="Images/program1.png" alt="Ignite Fat Loss Program">
+                    </div>
+                    <div class="program-content">
+                        <span class="program-category">Weight Loss • Beginner</span>
+                        <h3 class="program-title">Ignite Fat Loss</h3>
+                        <p class="program-description">High-intensity metabolic conditioning designed to torch calories and boost your metabolism for hours after your workout.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 4 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Personalized nutrition plan</li>
+                            <li><i class="fas fa-check"></i> Progress tracking</li>
+                            <li><i class="fas fa-check"></i> Community support</li>
+                        </ul>
+                        <div class="program-footer">
+                            <!--<div class="program-price">$79<span>/month</span></div>-->
+                            <button class="program-btn">Start Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 2 - Apex Strength -->
+                <div class="program-card" data-category="muscle-building">
+                    <div class="program-image">
+                        <img src="Images/program2.png" alt="Apex Strength Program">
+                    </div>
+                    <div class="program-content">
+                        <span class="program-category">Muscle Building</span>
+                        <h3 class="program-title">Apex Strength</h3>
+                        <p class="program-description">Focused on progressive overload and compound movements to build solid muscle and raw power.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 5 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Personal training session</li>
+                            <li><i class="fas fa-check"></i> Advanced techniques</li>
+                            <li><i class="fas fa-check"></i> Strength assessment</li>
+                        </ul>
+                        <div class="program-footer">
+                            <!--<div class="program-price">$99<span>/month</span></div>-->
+                            <button class="program-btn">Start Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 3 -->
+                <div class="program-card" data-category="toning functional">
+                    <div class="program-image">
+                        <img src="Images/program3.png" alt="Sculpt & Define Program">
+                    </div>
+                    <div class="program-content">
+                        <span class="program-category">Toning • Functional</span>
+                        <h3 class="program-title">Sculpt & Define</h3>
+                        <p class="program-description">A blend of strength training and high-rep work to create long, lean muscle and definition.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 4 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Body composition analysis</li>
+                            <li><i class="fas fa-check"></i> Flexibility training</li>
+                            <li><i class="fas fa-check"></i> Custom workout plans</li>
+                        </ul>
+                        <div class="program-footer">
+                            <!--<div class="program-price">$89<span>/month</span></div>-->
+                            <button class="program-btn">Start Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 4 - Primal Move -->
+                <div class="program-card" data-category="functional beginner">
+                    <div class="program-image">
+                        <img src="Images/program4.png" alt="Primal Move Program">
+                    </div>
+                    <div class="program-content">
+                        <span class="program-category">Functional • Beginner</span>
+                        <h3 class="program-title">Primal Move</h3>
+                        <p class="program-description">Improve your everyday movement, enhance joint health, and build a resilient, injury-proof body.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 3 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Mobility assessment</li>
+                            <li><i class="fas fa-check"></i> Functional movement patterns</li>
+                            <li><i class="fas fa-check"></i> Injury prevention techniques</li>
+                        </ul>
+                        <div class="program-footer">
+                            <!--<div class="program-price">$69<span>/month</span></div>-->
+                            <button class="program-btn">Start Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 5 -->
+                <div class="program-card" data-category="beginner">
+                    <div class="program-image">
+                        <img src="Images/program5.png" alt="First Step Program">
+                    </div>
+                    <div class="program-content">
+                        <span class="program-category">Beginner</span>
+                        <h3 class="program-title">First Step</h3>
+                        <p class="program-description">Your complete introduction to the gym. Learn proper form, build confidence, and establish a solid fitness base.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 3 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Form correction sessions</li>
+                            <li><i class="fas fa-check"></i> Equipment orientation</li>
+                            <li><i class="fas fa-check"></i> Foundational movements</li>
+                        </ul>
+                        <div class="program-footer">
+                            <!--<div class="program-price">$59<span>/month</span></div>-->
+                            <button class="program-btn">Start Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 6 - The Grind -->
+                <div class="program-card" data-category="muscle-building toning">
+                    <div class="program-image">
+                        <img src="Images/program6.png" alt="The Grind Program">
+                    </div>
+                    <div class="program-content">
+                        <span class="program-category">Muscle Building • Toning</span>
+                        <h3 class="program-title">The Grind</h3>
+                        <p class="program-description">For those ready to level up. More complex movements, increased intensity, and structured cycles for continuous progress.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 5-6 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Advanced programming</li>
+                            <li><i class="fas fa-check"></i> Performance metrics</li>
+                            <li><i class="fas fa-check"></i> Competition preparation</li>
+                        </ul>
+                        <div class="program-footer">
+                            <!--<div class="program-price">$119<span>/month</span></div>-->
+                            <button class="program-btn">Start Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Success Stories</h2>
+                <p>See how our programs have transformed the lives of our members.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I lost 20lbs with Ignite Fat Loss and finally feel in control of my health! The trainers are amazing and the community support kept me motivated."</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="Images/randomUser1.jpg" alt="Sarah K.">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah K.</h4>
+                            <p>Ignite Fat Loss Member</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Apex Strength helped me gain 15lbs of muscle in just 4 months. The structured program and expert guidance made all the difference."</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="Images/randomUser2.jpg" alt="Michael T.">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael T.</h4>
+                            <p>Apex Strength Member</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"As a complete beginner, First Step gave me the confidence and knowledge to start my fitness journey. I'm now stronger and more energetic than ever!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="Images/randomUser3.jpg" alt="Jessica L.">
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica L.</h4>
+                            <p>First Step Member</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Transform Your Body?</h2>
+            <p>Schedule a free consultation with our expert trainers. We'll assess your goals and create a personalized plan to help you achieve them.</p>
+            <a href="#" class="cta-button" id="book-consultation-btn">Book My Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Fitness Club</h3>
+                    <p>Transform your body, transform your life. Join us today and start your fitness journey with expert trainers and personalized plans.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="diet.html">Diet Plans</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="store.html">Store</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">Weight Loss</a></li>
+                        <li><a href="#">Muscle Building</a></li>
+                        <li><a href="#">Toning</a></li>
+                        <li><a href="#">Functional Fitness</a></li>
+                        <li><a href="#">Beginner Programs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, City</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@fitnessclub.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Fitness Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Book a Session Modal - IMPROVED -->
+    <div class="modal" id="book-session-modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h2 class="modal-title">Book Your Free Session</h2>
+            <form id="session-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="program">Program Interest</label>
+                    <select id="program" name="program">
+                        <option value="">Select a program</option>
+                        <option value="ignite-fat-loss">Ignite Fat Loss</option>
+                        <option value="apex-strength">Apex Strength</option>
+                        <option value="sculpt-define">Sculpt & Define</option>
+                        <option value="primal-move">Primal Move</option>
+                        <option value="first-step">First Step</option>
+                        <option value="the-grind">The Grind</option>
+                        <option value="not-sure">Not sure yet</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="time">Preferred Time</label>
+                    <select id="time" name="time" required>
+                        <option value="">Select a time</option>
+                        <option value="morning">Morning (8am-12pm)</option>
+                        <option value="afternoon">Afternoon (12pm-4pm)</option>
+                        <option value="evening">Evening (4pm-8pm)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="goals">Fitness Goals</label>
+                    <textarea id="goals" name="goals" rows="4" placeholder="Tell us about your fitness goals, any injuries or limitations, and what you hope to achieve..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Book My Free Session</button>
+            </form>
+        </div>
+    </div>
+
+    
+</body>
+</html>
