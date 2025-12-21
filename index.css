@@ -270,7 +270,6 @@ nav a:hover{
 .abc h1 {
     font-size: 50px;
     color: #00e1ff;
-    /* text-shadow: 0 0 20px #00e1ff; */
 }
 
 .abc p {
@@ -305,15 +304,21 @@ nav a:hover{
 }
 
 .about {
-    height: 100vh;
     background: url('../Images/bg2.jpg') center/cover no-repeat;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    flex-direction: column;
-    color: #fff;
     position: relative;
+    padding: 120px 80px;
+    color: white;
+}
+
+.about-content {
+    position: relative;
+    z-index: 2;
+}
+
+.why-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
 }
 
 .why-left {
@@ -326,15 +331,15 @@ nav a:hover{
 }
 
 .why-big {
-    font-size: 200px;         /* Bigger font */
+    font-size: 200px;         
     font-weight: 800;
-    color: #00e1ff;          /* Choose your colour */
+    color: #00e1ff;         
 }
 
 .why-small {
-    font-size: 100px;         /* Smaller than Why */
+    font-size: 100px;         
     font-weight: 700;
-    color: white;          /* Different colour */
+    color: white;          
     margin-left: 5px;
 }
 
@@ -374,9 +379,9 @@ nav a:hover{
     margin-top: 8px;
     line-height: 1.5;
     color: #d8d8d8;
+    text-align: left;
 }
 
-/* Make Font Awesome icons look good */
 .why-feature i {
     font-size: 22px;
 }
@@ -426,10 +431,10 @@ nav a:hover{
 
 /* Footer */
 footer {
-    background-color: rgba(0, 0, 0, 0.8);
-    color: white;
-    padding: 4rem 0 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+   background: rgba(0, 0, 0, 0.85);
+   color: white;
+   padding: 50px 0;
+   width: 100%;
 }
 
 .footer-container {
@@ -442,14 +447,12 @@ footer {
 .footer-column h3 {
     font-size: 1.2rem;
     margin-bottom: 1.5rem;
-    position: relative;
     padding-bottom: 0.5rem;
     color: var(--primary);
 }
 
 .footer-column h3::after {
     content: '';
-    position: absolute;
     bottom: 0;
     left: 0;
     width: 40px;

@@ -2,14 +2,14 @@
 <html>
 <head>
     <title>Login</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Styles/login.css">
 </head>
 <body>
 
-<div class="box">
+<!--<div class="box">
     <h2>Login</h2>
 
-    <form action="login.php" method="POST">
+    <form action="php/login.php" method="POST">
         <input type="text" name="username" placeholder="Username" required>
         <input type="password" name="password" placeholder="Password" required>
         <button type="submit">Login</button>
@@ -19,6 +19,28 @@
     <p><a href="index.html">Back to Home</a></p>
     <a href="home.html">Home page</a>
 </div>
+-->
+
+<div class="login-container">
+    <h2>Fitness Club</h2>
+    <form action="php/login.php" method="post">
+      <div class="formName">
+        <!-- <input id="fname" type="text" name="name" placeholder="Full Name" required> -->
+        <input id="lname" type="text" name="username" placeholder="User Name" required>
+      </div>
+      <div class="formDetails">
+        <!-- <input id="email" type="email" name="email" placeholder="Email Address" required> -->
+        <input type="password" name="password" placeholder="Password" required>
+      </div>
+      <!-- <input id="address" type="text" name="address" placeholder="Address" rows="3" required></textarea> -->
+      <button type="submit">Log In</button>
+    </form>
+    <div class="backButton">
+      <a href="home.html">&lt; Go to Home Page</a>
+      <br>
+      <!-- <a href="login.html">Already have an account?</a> -->
+    </div>
+  </div>
 
 </body>
 </html>
